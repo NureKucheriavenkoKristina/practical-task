@@ -1,0 +1,70 @@
+{
+ "problem": "D1",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-19T17:58:28",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Alla": [
+       0,
+       1
+      ],
+      "Bohdan": [
+       0,
+       1
+      ],
+      "Vitalii": [
+       0,
+       1
+      ],
+      "Hanna": [
+       0,
+       1
+      ],
+      "Dariia": [
+       0,
+       1
+      ]
+     },
+     "all_different": [
+      [
+       "Alla",
+       "Bohdan",
+       "Vitalii",
+       "Hanna",
+       "Dariia"
+      ]
+     ],
+     "constraints": [
+      "Alla == (Bohdan == 1) and (Vitalii == 1)",
+      "Bohdan == (Hanna == 0)",
+      "Vitalii == (Alla == 1) or (Dariia == 1)",
+      "Hanna == ((Alla == 1) + (Bohdan == 1) + (Vitalii == 1) + (Hanna == 1) + (Dariia == 1) == 2)",
+      "Dariia != (Vitalii == 1)",
+      "Dariia != (Alla == 1)",
+      "Alla + Bohdan + Vitalii + Hanna + Dariia == 3"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  }
+ },
+ "error": null,
+ "seconds": 5.2,
+ "llm_calls": 1
+}

@@ -1,0 +1,82 @@
+{
+ "problem": "D5",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-19T18:05:44",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Yaryna": [
+       1,
+       6
+      ],
+      "Zakhar": [
+       1,
+       6
+      ],
+      "Ilko": [
+       1,
+       6
+      ],
+      "Kyrylo": [
+       1,
+       6
+      ],
+      "Lada": [
+       1,
+       6
+      ],
+      "Marko": [
+       1,
+       6
+      ]
+     },
+     "all_different": [
+      [
+       "Yaryna",
+       "Zakhar",
+       "Ilko",
+       "Kyrylo",
+       "Lada",
+       "Marko"
+      ]
+     ],
+     "constraints": [
+      "Kyrylo == 6",
+      "(Yaryna == 1) or (Yaryna == 2) or (Yaryna == 3) or (Yaryna == 4) or (Yaryna == 5)",
+      "(Zakhar == 1) or (Zakhar == 2) or (Zakhar == 3) or (Zakhar == 4) or (Zakhar == 5)",
+      "(Ilko == 1) or (Ilko == 2) or (Ilko == 3) or (Ilko == 4) or (Ilko == 5)",
+      "(Marko == 1) or (Marko == 2) or (Marko == 3) or (Marko == 4) or (Marko == 5)",
+      "((Yaryna == 1) and (Zakhar == 2)) or ((Yaryna == 2) and (Zakhar == 1)) or ((Yaryna == 2) and (Zakhar == 3)) or ((Yaryna == 3) and (Zakhar == 2)) or ((Yaryna == 3) and (Zakhar == 4)) or ((Yaryna == 4) and (Zakhar == 3)) or ((Yaryna == 4) and (Zakhar == 5)) or ((Yaryna == 5) and (Zakhar == 4)) or ((Yaryna == 5) and (Zakhar == 6))",
+      "((Ilko == 1) and (Marko == 2)) or ((Ilko == 2) and (Marko == 1)) or ((Ilko == 2) and (Marko == 3)) or ((Ilko == 3) and (Marko == 2)) or ((Ilko == 3) and (Marko == 4)) or ((Ilko == 4) and (Marko == 3)) or ((Ilko == 4) and (Marko == 5)) or ((Ilko == 5) and (Marko == 4))",
+      "Kyrylo == 6",
+      "Lada == 2",
+      "Kyrylo != 1",
+      "Marko != 1",
+      "Ilko != 1",
+      "Lada != 1",
+      "Lada != 6"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  }
+ },
+ "error": null,
+ "seconds": 23.4,
+ "llm_calls": 1
+}

@@ -1,0 +1,25 @@
+{
+ "problem": "D5",
+ "pipeline": "monolith",
+ "run": 1,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-19T18:05:12",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Yaryna": 1,
+   "Zakhar": 3,
+   "Ilko": 4,
+   "Kyrylo": 6,
+   "Lada": 2,
+   "Marko": 5
+  },
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Given the conditions, let's deduce the order of the students step by step. First, we know Lada is in position 2. Kyrylo is at the right end, so Kyrylo is in position 6. Yaryna and Zakhar are separated by exactly one person, and Zakhar is to the left of Yaryna. Marko and Ilko are separated by exactly two people, and Marko is to the left of Ilko. Let's try to fit these conditions together. If we place Yaryna and Zakhar, and then Ilko and Marko, we can find a consistent order. Let's try Yaryna in position 1, Zakhar in position 3, Ilko in position 4, Marko in position 5, and the remaining positions for Kyrylo and Lada. This gives us the order: Yaryna (1), Zakhar (3), Ilko (4), Kyrylo (6), Lada (2), Marko (5). This satisfies all conditions. Therefore, the status is 'unique'. The solution is: {Yaryna: 1, Zakhar: 3, Ilko: 4, Kyrylo: 6, Lada: 2, Marko: 5}."
+ },
+ "error": null,
+ "seconds": 13.9,
+ "llm_calls": 1
+}

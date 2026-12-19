@@ -1,0 +1,64 @@
+{
+ "problem": "D4",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-19T18:05:07",
+ "answer": {
+  "status": "none",
+  "solution": {},
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Dictionary": [
+       1,
+       4
+      ],
+      "Atlas": [
+       1,
+       4
+      ],
+      "Novel": [
+       1,
+       4
+      ],
+      "Cookbook": [
+       1,
+       4
+      ]
+     },
+     "all_different": [
+      [
+       "Dictionary",
+       "Atlas",
+       "Novel",
+       "Cookbook"
+      ]
+     ],
+     "constraints": [
+      "Atlas == 1 or Atlas == 4",
+      "Dictionary == Atlas - 1",
+      "Novel == Atlas + 1",
+      "abs(Dictionary - Atlas) == 1",
+      "abs(Novel - Atlas) == 1",
+      "Atlas != 4"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "none",
+   "n_solutions": 0,
+   "objective": null,
+   "first_solution": null
+  }
+ },
+ "error": null,
+ "seconds": 5.1,
+ "llm_calls": 1
+}

@@ -1,0 +1,24 @@
+{
+ "problem": "D1",
+ "pipeline": "monolith",
+ "run": 2,
+ "model": "qwen2.5:3b",
+ "timestamp": "2026-12-19T17:58:19",
+ "answer": {
+  "status": "multiple",
+  "solution": {
+   "Alla": "knave",
+   "Bohdan": "knight",
+   "Vitalii": "knight",
+   "Hanna": "knight",
+   "Dariia": "knight"
+  },
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Let's analyze the statements one by one and see if we can determine the truth-tellers (knights) and liars (knives) among Alla, Bohdan, Vitalii, Hanna, and Dariia. We'll check each statement against the possible scenarios to see if they can all be true or false at the same time. We'll start with the statements and see if we can find a consistent solution."
+ },
+ "error": null,
+ "seconds": 3.1,
+ "llm_calls": 1
+}
